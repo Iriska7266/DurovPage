@@ -1,15 +1,51 @@
-*.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+# Built application files
+*.apk
+*.aab
+*.ap_
+*.apks
+
+# Files for the Dalvik VM
+*.dex
+
+# Java / Kotlin class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+
+# Gradle files
+.gradle/
+build/
+**/build/
+.gradletasknamecache
+
+# Local configuration file (SDK path, NDK path, local secrets)
 local.properties
+
+# Proguard / R8
+proguard/
+**/mapping.txt
+**/seeds.txt
+**/usage.txt
+
+# Log files
+*.log
+hs_err_pid*
+replay_pid*
+
+# Android Studio / NDK / CMake
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IntelliJ / Android Studio IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+Thumbs.db
+*.stackdump
